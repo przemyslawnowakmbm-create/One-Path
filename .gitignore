@@ -1,0 +1,87 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Build output
+dist/
+build/
+out/
+*.tsbuildinfo
+
+# SQLite database files (working data, not source)
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Embeddings and vector index files
+*.lance/
+*.vectorlite
+
+# tree-sitter compiled grammars (rebuilt locally)
+*.wasm
+!src/**/*.wasm
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# IDE and editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# OS files
+desktop.ini
+ehthumbs.db
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime and temp
+tmp/
+temp/
+.cache/
+.temp/
+*.pid
+*.seed
+
+# Coverage and test artifacts
+coverage/
+.nyc_output/
+*.lcov
+
+# Daemon runtime files
+*.sock
+*.pid
+op-daemon.lock
+
+# Forge working files (if used)
+.forge/
+.planning/
+
+# Snapshots and backups
+snapshots/
+backups/
+*.bak
+
+# Generated UI assets (rebuilt from source)
+ui/dist/
+ui/node_modules/
+
+# Package manager locks (keep one, ignore others)
+# Uncomment the ones you don't use:
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
